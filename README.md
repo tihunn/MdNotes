@@ -20,7 +20,7 @@
 
 ## Установка
 
-1. Соберите `MdNotes.dll` (ниже) и закройте Notepad++.
+1. Скачайте `MdNotes.dll` из [Releases](https://github.com/tihunn/MdNotes/releases) или соберите сами (ниже) и закройте Notepad++.
 2. Положите её в `C:\Program Files\Notepad++\plugins\MdNotes\`.
 3. Для диаграмм положите туда же `mermaid.min.js` из [mermaid](https://github.com/mermaid-js/mermaid) (проверено на 11.16.0). Рисует их установленный Chrome или Edge в фоне, без интернета. Картинки хранятся в `%TEMP%\MdNotes`.
 4. По желанию положите `theme\Notes Dark.xml` в `C:\Program Files\Notepad++\themes\` и выберите её в настройках тёмного режима.
